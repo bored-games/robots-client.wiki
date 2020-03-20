@@ -4,6 +4,7 @@ Welcome to the wiki for `robots-client`! More information will be available some
 
 # General information
 * [[Encoding a board|Encoding-a-board]]
+* [[Types and Type Aliases|Types-and-Type-Aliases]]
 
 # Resources & API
 * [[API]]
